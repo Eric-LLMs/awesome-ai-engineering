@@ -263,6 +263,8 @@ The Model Context Protocol connects agents to tools and data. For agent-to-agent
 
 👉 **[Explore Model Context Protocol (MCP) Projects on GitHub](https://github.com/Eric-LLMs/awesome-mcp-servers)** *A curated collection of industry-standard Model Context Protocol (MCP) server implementations.*
 
+* **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com):** Open-access medical knowledge base (`CC BY 4.0`) featuring a zero-auth Streamable HTTP MCP server (`https://healthvietnam.com/mcp`, 12 read-only tools), 5 installable `SKILL.md` clinical/nutrition skills, 16 core WHO Asia-Pacific calculators (41 web tools), and a 15-language directory.
+
 [⬆️ Back to Top : Table of Contents](#top)  
   
 ---
