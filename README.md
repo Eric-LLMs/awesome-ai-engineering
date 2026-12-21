@@ -103,6 +103,7 @@ Covers the full-stack AI infrastructure for the enterprise — AI chips, compute
 * **[Volcano](https://github.com/volcano-sh/volcano):** A Kubernetes-native batch system with advanced GPU scheduling and job queueing — widely adopted for enterprise AI clusters.
 
 * **[KubeRay](https://github.com/ray-project/kuberay):** A Kubernetes operator for running Ray clusters, bridging distributed compute with cloud-native orchestration.
+* **[ReMynd MCP](https://github.com/move37-com/remynd-mcp)** - MCP server for ReMynd — gives Claude Code, Codex, or any MCP agent access to local photographic memory stored on your computer by default.
 
 **III. Training & Post-training**
 
